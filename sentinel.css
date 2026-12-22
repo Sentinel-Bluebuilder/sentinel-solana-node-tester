@@ -10,16 +10,16 @@
 
 /* ─── Fonts ───
  * Plan Manager canon (public/design-tokens.md):
- *   Europa Bold (700, self-hosted) → entire UI, headings forced via !important.
+ *   Outfit (variable, self-hosted) → entire UI, headings 600 via !important.
  *   Noto Sans Mono (jsDelivr @import above) → machine strings (addresses,
  *   hashes, denoms, log output). Exposed via var(--font-mono) and .mono.
  * !important on the universal + heading rules neutralises legacy inline
  * font-family declarations that pre-date the canon migration.
  */
 @font-face {
-  font-family: 'Europa';
-  src: url('/fonts/europa-bold.ttf') format('truetype');
-  font-weight: 700;
+  font-family: 'Outfit';
+  src: url('/fonts/outfit-latin-wght-normal.woff2') format('woff2');
+  font-weight: 100 900;
   font-style: normal;
   font-display: swap;
 }
@@ -87,9 +87,9 @@
   --shadow-accent: 0 0 32px rgba(30, 136, 229, 0.22);
   --shadow-green: 0 0 28px rgba(0, 200, 83, 0.22);
 
-  /* Fonts — Plan Manager canon: Europa (display), Noto Sans Mono (machine strings) */
-  --font-display: 'Europa', -apple-system, 'Segoe UI', Roboto, sans-serif;
-  --font-serif:   'Europa', -apple-system, 'Segoe UI', sans-serif;
+  /* Fonts — Plan Manager canon: Outfit (display), Noto Sans Mono (machine strings) */
+  --font-display: 'Outfit', -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-serif:   'Outfit', -apple-system, 'Segoe UI', sans-serif;
   --font-mono:    'Noto Sans Mono', 'Liberation Mono', Consolas, ui-monospace, monospace;
 }
 
@@ -140,19 +140,15 @@ html[data-theme="light"] {
 /* ─── Reset ─── */
 * { box-sizing: border-box; margin: 0; padding: 0; }
 
-/* Europa Bold is the single UI typeface. Europa has only a 700 cut, so every
- * element is clamped to weight 700 and font-synthesis is disabled to stop the
- * browser from fake-bolding or fake-regularizing. !important mirrors Plan
- * Manager (public/index.html:117) so legacy inline font-family declarations
- * can't leak through. Mono elements stay mono. */
+/* Outfit is the single UI typeface (variable, 100-900). !important mirrors Plan Manager so legacy inline
+ * font-family declarations can't leak through. Mono elements stay mono. */
 *, *::before, *::after {
-  font-family: 'Europa', -apple-system, 'Segoe UI', Roboto, sans-serif !important;
-  font-weight: 700;
+  font-family: 'Outfit', -apple-system, 'Segoe UI', Roboto, sans-serif !important;
   font-synthesis: none;
 }
 .page-hero-title, .page-hero-title *, h1, h2, h3 {
-  font-family: 'Europa', -apple-system, 'Segoe UI', sans-serif !important;
-  font-weight: 700 !important;
+  font-family: 'Outfit', -apple-system, 'Segoe UI', sans-serif !important;
+  font-weight: 600 !important;
 }
 code, pre, kbd, samp, .mono, .mono-inline, .mono-tag {
   font-family: var(--font-mono) !important;

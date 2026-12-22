@@ -24,6 +24,10 @@ license, including `rpc-websockets` (LGPL-3.0-only), which `@solana/web3.js` use
 | [express](https://www.npmjs.com/package/express) | MIT |
 | [tweetnacl](https://www.npmjs.com/package/tweetnacl) | Unlicense |
 
+## Font
+
+Outfit: SIL Open Font License 1.1, text in [`fonts/outfit-OFL.txt`](fonts/outfit-OFL.txt).
+
 ## Names, logos and fonts
 
 Product names, logos and fonts of other companies belong to their owners. They are not covered by this repository's license,

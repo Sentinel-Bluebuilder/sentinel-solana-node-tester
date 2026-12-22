@@ -1446,7 +1446,7 @@ const PUBLIC_CSP = [
   // fall back to letter tiles ("US", "DE") which users reported as "distorted".
   "img-src 'self' data: https://flagcdn.com",
   // sentinel.css @imports Noto Sans Mono from jsDelivr (Plan Manager canon).
-  // Europa Bold is self-hosted from /fonts/, so no external font-src needed.
+  // Outfit is self-hosted from /fonts/, so no external font-src needed.
   "style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net",
   "script-src 'self' 'unsafe-inline'",
   "connect-src 'self'",
